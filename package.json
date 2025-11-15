@@ -1,0 +1,19 @@
+{
+  "name": "priority-task-queue-sqlite",
+  "version": "1.0.0",
+  "description": "A priority-based task queue with SQLite persistence and retry support",
+  "main": "src/demo.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/demo.js",
+    "demo": "node src/demo.js"
+  },
+  "keywords": ["task-queue", "sqlite", "priority", "retry"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sqlite": "^4.1.2",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.0"
+  }
+}
